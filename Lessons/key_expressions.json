@@ -44,5 +44,18 @@
       { "korean": "에린 씨는 프랑스 사람이 아니에요", "english": "Erin is not French." }
     ],
     "tip" : "Use 이 when N ends by a consonant.\nUse 가 when N ends with a vowel."
+  },
+  {
+    "category": "Refer to things",
+    "korean": "이거/그거/저거",
+    "romanization": "igeo/geugeo/jeogeo",
+    "meaning": "This/That",
+    "explanation": "이거/그거/저거 are terms used to refer to things.\n\nIf the object is closer to the person speaking, then say '이거.\nIf the object is closer to the person listening, then say 그거.\nIf the object is far from both the speaker and the listener, then say '저거.\n\nThese words can't be used to refer to people",
+    "examples": [
+      { "korean": "이거는 뭐예요?", "english": "What is this? (The speaker is close to the object)" },
+      { "korean": "그거는 효대폰이에요", "english": "That's a smartphone. (The speaker is far from the object)" },
+      { "korean": "저거는 가방이에요", "english": "That's a bag. (The speaker and the listener are far from the object)" }
+    ],
+    "tip" : "When is is obvious to the other person what the topic is, it can be omitted. For example when asking '이거는 뭐예요?', the other person can answer '가방이에요'."
   }
 ]

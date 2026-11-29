@@ -27,8 +27,8 @@
     "meaning": "name",
     "explanation": "Used to ask the name of someone for exemple.",
     "examples": [
-      { "korean": "이르이 뫄예요?", "english": "What's your name?" },
-      { "korean": "이르 소개하기", "english": "Introducing your name." }
+      { "korean": "이름이 뫄예요?", "english": "What's your name?" },
+      { "korean": "이름 소개하기", "english": "Introducing your name." }
     ]
   },
   {

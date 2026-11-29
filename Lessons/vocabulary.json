@@ -94,7 +94,7 @@
       { "korean": "저는 선생님이에요", "english": "I am a teacher" }
     ]
   },
-    {
+  {
     "category": "Jobs",
     "korean": "가수",
     "romanization": "gasu",
@@ -102,6 +102,36 @@
     "explanation": "",
     "examples": [
       { "korean": "저는 가수예요", "english": "I am a singer" }
+    ]
+  },
+  {
+    "category": "Object",
+    "korean": "창문",
+    "romanization": "chanmun",
+    "meaning": "Window",
+    "explanation": "",
+    "examples": [
+      { "korean": "이거는 창문이에요", "english": "This is a window." }
+    ]
+  },
+  {
+    "category": "Object",
+    "korean": "공책",
+    "romanization": "gongchek",
+    "meaning": "Book",
+    "explanation": "",
+    "examples": [
+      { "korean": "그거는 공책이 아니에요", "english": "That's not a book." }
+    ]
+  },
+  {
+    "category": "Object",
+    "korean": "볼펜",
+    "romanization": "bolpen",
+    "meaning": "Pen",
+    "explanation": "",
+    "examples": [
+      { "korean": "볼펜는 창문이에요", "english": "This is a pen." }
     ]
   }
 

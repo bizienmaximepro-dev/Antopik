@@ -33,15 +33,15 @@
     ]
   },
   {
-    "category": "Introducing another person",
-    "korean": "N+은/는",
-    "romanization": "N+eun/neun",
-    "meaning": "None",
-    "explanation": "은/는 is a particle attached to the noun that is the topic of the sentence.",
+    "category": "Negation",
+    "korean": "N이/가 아니에요",
+    "romanization": "N i/ga anieyo",
+    "meaning": "Not N",
+    "explanation": "The noun (n) takes 이 or 가 at the end followed by 아니에요 to form a negation in a sentence.",
     "examples": [
-      { "korean": "멕심씨는 학생이에요", "english": "Maxime is a student" },
-      { "korean": "이쪽은 (or 여기) ... 이에요/예요.", "english": "This person (or here) is ..." },
-      { "korean": "이분은... 이에요/예요.", "english": "This person (honorific form) is ..." }
+      { "korean": "멕심씨는 선생님이 아니에요", "english": "Maxime is not a teacher." },
+      { "korean": "저는 의사가 아니에요", "english": "I'm not a doctor." },
+      { "korean": "에린 씨는 프랑스 사람이 아니에요", "english": "Erin is not French." }
     ]
   }
 ]

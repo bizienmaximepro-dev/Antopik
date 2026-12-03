@@ -143,5 +143,15 @@
     "examples": [
       { "korean": "저거는 시겨이에요", "english": "That is a clock." }
     ]
+  },
+  {
+    "category": "Object",
+    "korean": "가방",
+    "romanization": "gabang",
+    "meaning": "Bag",
+    "explanation": "",
+    "examples": [
+      { "korean": "이거는 가방이 아니에요", "english": "This is not a clock." }
+    ]
   }
 ]

@@ -107,7 +107,7 @@
   {
     "category": "Object",
     "korean": "창문",
-    "romanization": "chanmun",
+    "romanization": "changmun",
     "meaning": "Window",
     "explanation": "",
     "examples": [
@@ -131,8 +131,17 @@
     "meaning": "Pen",
     "explanation": "",
     "examples": [
-      { "korean": "볼펜는 창문이에요", "english": "This is a pen." }
+      { "korean": "이거는 볼펜이에요", "english": "This is a pen." }
+    ]
+  },
+  {
+    "category": "Object",
+    "korean": "시겨",
+    "romanization": "sigye",
+    "meaning": "Clock",
+    "explanation": "",
+    "examples": [
+      { "korean": "저거는 시겨이에요", "english": "That is a clock." }
     ]
   }
-
 ]

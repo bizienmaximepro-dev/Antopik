@@ -57,5 +57,19 @@
       { "korean": "저거는 가방이에요", "english": "That's a bag. (The speaker and the listener are far from the object)" }
     ],
     "tip" : "When is is obvious to the other person what the topic is, it can be omitted. For example when asking '이거는 뭐예요?', the other person can answer '가방이에요'."
+  },
+  {
+    "category": "Ownership",
+    "korean": "N(의) N",
+    "romanization": "N(wi) N",
+    "meaning": "'Belongs to'",
+    "explanation": "의 is used to show ownership or belonging to and is often pronounced '에' or is omitted.",
+    "examples": [
+      { "korean": "누구의 볼펜이에요?", "english": "Whose pen is this?" },
+      { "korean": "그거는 멕심 씨의 효대폰이에요", "english": "That is Maxime's cell phone." },
+      { "korean": "이거는 제 가방이에요 (저+의=제)", "english": "This is my bag." },
+      { "korean": "처거는 케빈 씨 공책이에요 (의 omitted)", "english": "This is Kevin's book." }
+    ],
+    "tip" : "Often pronounced '에' or omitted."
   }
 ]

@@ -1,0 +1,33 @@
+[
+  {
+    "category": "sino-korean numbers 1",
+    "korean": "영/공(0), 일(1), 이(2), 삼(3), 사(4), 오(5), 육(6), 칠(7), 팔(8), 구(9), 십(10)",
+    "romanization": "",
+    "meaning": "sino-korean numbers",
+    "explanation": "In Korean, there is two number systems. This one is used for dates, money, phone numbers, min/sec, floors and numbers above 100.",
+    "examples": [
+      { "korean": "십일", "pronunciation": "11" },
+      { "korean": "사십오", "pronunciation": "45" },
+      { "korean": "칠십팔", "pronunciation": "78" },
+      { "korean": "구십구", "pronunciation": "99" }
+    ],
+    "tip" : "For 0, '영' is used for maths, temperature and decimal; '공' is used for phone numbers."
+  },
+  {
+    "category": "sino-korean numbers 2",
+    "korean": "백(100), 천(1k), 만(10k), 억(100M))",
+    "romanization": "",
+    "meaning": "sino-korean numbers",
+    "explanation": "In Korean, there is two number systems. This one is used for dates, money, phone numbers, min/sec, floors and numbers above 100.",
+    "examples": [
+      { "korean": "삼백육십오", "pronunciation": "365" },
+      { "korean": "이천이십육", "pronunciation": "2026" },
+      { "korean": "육만구천사백팔십칠", "pronunciation": "69 487" },
+      { "korean": "이십오만", "pronunciation": "250 000" },
+      { "korean": "칠백삼십만", "pronunciation": "7 300 000" },
+      { "korean": "천만오십", "pronunciation": "10 000 050" },
+      { "korean": "일억", "pronunciation": "100 000 000" }
+    ],
+    "tip" : "Korean groups numbers by 만(10k) : (ø/십/백/천)만 = 10k/100k/1000k/10000k.\n'언 is the only number that keeps '일언'."
+  }
+]

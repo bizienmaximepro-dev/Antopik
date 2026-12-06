@@ -4,7 +4,7 @@
     "korean": "영/공(0), 일(1), 이(2), 삼(3), 사(4), 오(5), 육(6), 칠(7), 팔(8), 구(9), 십(10)",
     "romanization": "",
     "meaning": "sino-korean numbers",
-    "explanation": "In Korean, there is two number systems. This one is used for dates, money, phone numbers, min/sec, floors and numbers above 100.",
+    "explanation": "In Korean, there are two number systems. This one is used for dates, money, phone numbers, min/sec, floors and numbers above 100.",
     "examples": [
       { "korean": "십일", "pronunciation": "11" },
       { "korean": "사십오", "pronunciation": "45" },
@@ -18,7 +18,7 @@
     "korean": "백(100), 천(1k), 만(10k), 억(100M))",
     "romanization": "",
     "meaning": "sino-korean numbers",
-    "explanation": "In Korean, there is two number systems. This one is used for dates, money, phone numbers, min/sec, floors and numbers above 100.",
+    "explanation": "In Korean, there are two number systems. This one is used for dates, money, phone numbers, min/sec, floors and numbers above 100.",
     "examples": [
       { "korean": "삼백육십오", "pronunciation": "365" },
       { "korean": "이천이십육", "pronunciation": "2026" },

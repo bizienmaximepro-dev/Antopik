@@ -105,7 +105,7 @@
     ]
   },
   {
-    "category": "Object",
+    "category": "Classroom objects",
     "korean": "창문",
     "romanization": "changmun",
     "meaning": "Window",
@@ -115,7 +115,7 @@
     ]
   },
   {
-    "category": "Classroom object",
+    "category": "Classroom objects",
     "korean": "공책",
     "romanization": "gongchaek",
     "meaning": "Book",
@@ -125,7 +125,7 @@
     ]
   },
   {
-    "category": "Classroom object",
+    "category": "Classroom objects",
     "korean": "볼펜",
     "romanization": "bolpen",
     "meaning": "Pen",
@@ -135,7 +135,7 @@
     ]
   },
   {
-    "category": "Classroom object",
+    "category": "Classroom objects",
     "korean": "시계",
     "romanization": "sigye",
     "meaning": "Clock",
@@ -145,7 +145,7 @@
     ]
   },
   {
-    "category": "Classroom object",
+    "category": "Classroom objects",
     "korean": "가방",
     "romanization": "gabang",
     "meaning": "Bag",
@@ -155,7 +155,7 @@
     ]
   },
   {
-    "category": "Classroom object",
+    "category": "Classroom objects",
     "korean": "컴퓨터",
     "romanization": "kompyuteo",
     "meaning": "Computer",
@@ -165,7 +165,7 @@
     ]
   },
   {
-    "category": "Classroom object",
+    "category": "Classroom objects",
     "korean": "의자",
     "romanization": "wija",
     "meaning": "Chair",
@@ -175,7 +175,17 @@
     ]
   },
   {
-    "category": "Classroom object",
+    "category": "Classroom objects",
+    "korean": "책상",
+    "romanization": "chaeksang",
+    "meaning": "Desk",
+    "explanation": "",
+    "examples": [
+      { "korean": "그거거는 책상이에요", "english": "This is a desk." }
+    ]
+  },
+  {
+    "category": "Items and objects",
     "korean": "책상",
     "romanization": "chaeksang",
     "meaning": "Desk",

@@ -77,7 +77,7 @@
   {
     "category": "Jobs",
     "korean": "학생",
-    "romanization": "hakseng",
+    "romanization": "haksaeng",
     "meaning": "Student",
     "explanation": "",
     "examples": [
@@ -87,7 +87,7 @@
     {
     "category": "Jobs",
     "korean": "선생님",
-    "romanization": "seonsengnim",
+    "romanization": "seonsaengnim",
     "meaning": "Teacher",
     "explanation": "",
     "examples": [
@@ -117,7 +117,7 @@
   {
     "category": "Classroom object",
     "korean": "공책",
-    "romanization": "gongchek",
+    "romanization": "gongchaek",
     "meaning": "Book",
     "explanation": "",
     "examples": [

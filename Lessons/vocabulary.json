@@ -115,7 +115,7 @@
     ]
   },
   {
-    "category": "Object",
+    "category": "Classroom object",
     "korean": "공책",
     "romanization": "gongchek",
     "meaning": "Book",
@@ -125,7 +125,7 @@
     ]
   },
   {
-    "category": "Object",
+    "category": "Classroom object",
     "korean": "볼펜",
     "romanization": "bolpen",
     "meaning": "Pen",
@@ -135,7 +135,7 @@
     ]
   },
   {
-    "category": "Object",
+    "category": "Classroom object",
     "korean": "시계",
     "romanization": "sigye",
     "meaning": "Clock",
@@ -145,7 +145,7 @@
     ]
   },
   {
-    "category": "Object",
+    "category": "Classroom object",
     "korean": "가방",
     "romanization": "gabang",
     "meaning": "Bag",

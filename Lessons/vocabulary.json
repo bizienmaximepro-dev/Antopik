@@ -1,17 +1,6 @@
 [
   {
     "category": "Vocabulary",
-    "korean": "물",
-    "romanization": "mul",
-    "meaning": "water",
-    "explanation": "Basic, very common word. It combines with other nouns: 물고기 (fish, literally 'water-animal').",
-    "examples": [
-      { "korean": "물 주세요", "english": "Water, please" },
-      { "korean": "물을 마셔요", "english": "I drink water" }
-    ]
-  },
-  {
-    "category": "Vocabulary",
     "korean": "학교",
     "romanization": "hakgyo",
     "meaning": "school",
@@ -167,11 +156,11 @@
   {
     "category": "Classroom objects",
     "korean": "의자",
-    "romanization": "wija",
+    "romanization": "uija",
     "meaning": "Chair",
     "explanation": "Not to be confuse with '의사' (doctor).",
     "examples": [
-      { "korean": "그거거는 의자예요", "english": "That is a computer." }
+      { "korean": "그거는 의자예요", "english": "That is a computer." }
     ]
   },
   {
@@ -181,17 +170,71 @@
     "meaning": "Desk",
     "explanation": "",
     "examples": [
-      { "korean": "그거거는 책상이에요", "english": "This is a desk." }
+      { "korean": "저거는 책상이에요", "english": "That is a desk." }
     ]
   },
   {
     "category": "Items and objects",
-    "korean": "책상",
-    "romanization": "chaeksang",
-    "meaning": "Desk",
+    "korean": "돈",
+    "romanization": "Don",
+    "meaning": "Monney",
     "explanation": "",
     "examples": [
-      { "korean": "그거거는 책상이에요", "english": "This is a desk." }
+      { "korean": "그거는 돈이에요", "english": "That is monney." }
+    ]
+  },
+  {
+    "category": "Items and objects",
+    "korean": "휴지",
+    "romanization": "hyuji",
+    "meaning": "Tissue/Toilet paper",
+    "explanation": "",
+    "examples": [
+      { "korean": "이거는 휴지예요", "english": "This is tissue." }
+    ]
+  },
+  {
+    "category": "Items and objects",
+    "korean": "안경",
+    "romanization": "angyeong",
+    "meaning": "Tissue/Toilet paper",
+    "explanation": "",
+    "examples": [
+      { "korean": "이거는 휴지예요", "english": "This is tissue." }
+    ]
+  },
+  {
+    "category": "Items and objects",
+    "korean": "카드",
+    "romanization": "kadeu",
+    "meaning": "Credit card",
+    "explanation": "",
+    "examples": [
+      { "korean": "그거는 카드가 아니에요", "english": "That's not a credit card." }
+    ]
+  },
+  {
+    "category": "Items and objects",
+    "korean": "물",
+    "romanization": "mul",
+    "meaning": "water",
+    "explanation": "Basic, very common word. It combines with other nouns: 물(water) + 고기(animal) =물고기(fish).",
+    "examples": [
+      { "korean": "물 주세요", "english": "Water, please" },
+      { "korean": "물을 마셔요", "english": "I drink water" },
+      { "korean": "이거는 물이 아니에요", "english": "This isn't water" }
+    ]
+  },
+  {
+    "category": "Items and objects",
+    "korean": "사진",
+    "romanization": "sajin",
+    "meaning": "Picture",
+    "explanation": "",
+    "examples": [
+      { "korean": "물 주세요", "english": "Water, please" },
+      { "korean": "물을 마셔요", "english": "I drink water" },
+      { "korean": "이거는 물이 아니에요", "english": "This isn't water" }
     ]
   }
 ]

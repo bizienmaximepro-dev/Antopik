@@ -153,5 +153,25 @@
     "examples": [
       { "korean": "이거는 가방이 아니에요", "english": "This is not a bag." }
     ]
+  },
+  {
+    "category": "Classroom object",
+    "korean": "컴퓨터",
+    "romanization": "kompyuteo",
+    "meaning": "Computer",
+    "explanation": "",
+    "examples": [
+      { "korean": "이거는 컴퓨터가 아니에요", "english": "This is not a computer." }
+    ]
+  },
+  {
+    "category": "Classroom object",
+    "korean": "의자",
+    "romanization": "wija",
+    "meaning": "Chair",
+    "explanation": "Not to be confuse with '의사' (doctor).",
+    "examples": [
+      { "korean": "그거거는 의자예요", "english": "This is not a computer." }
+    ]
   }
 ]

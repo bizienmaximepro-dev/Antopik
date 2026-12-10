@@ -136,7 +136,7 @@
   },
   {
     "category": "Object",
-    "korean": "시겨",
+    "korean": "시계",
     "romanization": "sigye",
     "meaning": "Clock",
     "explanation": "",
@@ -151,7 +151,7 @@
     "meaning": "Bag",
     "explanation": "",
     "examples": [
-      { "korean": "이거는 가방이 아니에요", "english": "This is not a clock." }
+      { "korean": "이거는 가방이 아니에요", "english": "This is not a bag." }
     ]
   }
 ]

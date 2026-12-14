@@ -46,7 +46,7 @@
     "tip" : "Use 이 when N ends by a consonant.\nUse 가 when N ends with a vowel."
   },
   {
-    "category": "Refer to things",
+    "category": "Refer to things 1",
     "korean": "이거/그거/저거",
     "romanization": "igeo/geugeo/jeogeo",
     "meaning": "This/That",
@@ -71,5 +71,19 @@
       { "korean": "처거는 케빈 씨 공책이에요 (의 omitted)", "english": "This is Kevin's book." }
     ],
     "tip" : "Often pronounced '에' or omitted."
+  },
+  {
+    "category": "Refer to things 2",
+    "korean": "이/그/저",
+    "romanization": "i/geu/jeo",
+    "meaning": "This/That",
+    "explanation": "거 is the spoken contraction of 것 ('thing').In 이거/그거/저거, '거' replace the noun.",
+    "examples": [
+      { "korean": "이 돈은 멕심 씨 돈이에요?", "english": "Is this your money Maxime?" },
+      { "korean": "그 사람은 에린 씨예요", "english": "That person is Erin."}
+    ],
+    "tip" : "When is is obvious to the other person what the topic is, it can be omitted. For example when asking '이거는 뭐예요?', the other person can answer '가방이에요'."
   }
+
+
 ]

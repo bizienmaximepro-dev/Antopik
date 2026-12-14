@@ -74,16 +74,25 @@
   },
   {
     "category": "Refer to things 2",
-    "korean": "이/그/저",
-    "romanization": "i/geu/jeo",
-    "meaning": "This/That",
+    "korean": "이/그/저 N",
+    "romanization": "i/geu/jeo N",
+    "meaning": "This/That N",
     "explanation": "거 is the spoken contraction of 것 ('thing').In 이거/그거/저거, '거' replace the noun.",
     "examples": [
       { "korean": "이 돈은 멕심 씨 돈이에요?", "english": "Is this your money Maxime?" },
       { "korean": "그 사람은 에린 씨예요", "english": "That person is Erin."}
-    ],
-    "tip" : "When is is obvious to the other person what the topic is, it can be omitted. For example when asking '이거는 뭐예요?', the other person can answer '가방이에요'."
+    ]
+  },
+  {
+    "category": "Do you have...?",
+    "korean": "N이/가 있어요/없어요",
+    "romanization": "N i/ga isseoyo/eopseoyo",
+    "meaning": "I do/don't have N",
+    "explanation": "It means that the subject of the sentence has N.",
+    "examples": [
+      { "korean": "멕심 씨는, 휴지가 있어요?", "english": "Do you have any tissues Maxime?" },
+      { "korean": "아니요, 없어요", "english": "No, I don't."},
+      { "korean": "저는 한국어 사전이 있어요", "english": "I have a korean dictionary "}
+    ]
   }
-
-
 ]

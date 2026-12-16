@@ -177,7 +177,7 @@
     "category": "Items and objects",
     "korean": "돈",
     "romanization": "Don",
-    "meaning": "Monney",
+    "meaning": "Money",
     "explanation": "",
     "examples": [
       { "korean": "그거는 돈이에요", "english": "That is monney." }
@@ -197,10 +197,10 @@
     "category": "Items and objects",
     "korean": "안경",
     "romanization": "angyeong",
-    "meaning": "Tissue/Toilet paper",
+    "meaning": "Glasses",
     "explanation": "",
     "examples": [
-      { "korean": "이거는 휴지예요", "english": "This is tissue." }
+      { "korean": "이거는 안경이에요", "english": "This is a pair of glasses." }
     ]
   },
   {
@@ -232,9 +232,7 @@
     "meaning": "Picture",
     "explanation": "",
     "examples": [
-      { "korean": "물 주세요", "english": "Water, please" },
-      { "korean": "물을 마셔요", "english": "I drink water" },
-      { "korean": "이거는 물이 아니에요", "english": "This isn't water" }
+      { "korean": "그거는 사진이에요", "english": "That's a picture." }
     ]
   }
 ]

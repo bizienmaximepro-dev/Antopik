@@ -217,7 +217,7 @@
     "category": "Items and objects",
     "korean": "물",
     "romanization": "mul",
-    "meaning": "water",
+    "meaning": "Water",
     "explanation": "Basic, very common word. It combines with other nouns: 물(water) + 고기(animal) =물고기(fish).",
     "examples": [
       { "korean": "물 주세요", "english": "Water, please" },
@@ -233,6 +233,67 @@
     "explanation": "",
     "examples": [
       { "korean": "그거는 사진이에요", "english": "That's a picture." }
+    ]
+  },
+  {
+    "category": "Food and ordering ",
+    "korean": "커피",
+    "romanization": "keopi",
+    "meaning": "Coffee ",
+    "explanation": "",
+    "examples": [
+      { "korean": "커피 주세요", "english": "A coffee please." }
+    ]
+  },
+  {
+    "category": "Food and ordering ",
+    "korean": "아메리카노",
+    "romanization": "amerikano",
+    "meaning": "Americano ",
+    "explanation": "An americano is a type of coffee.",
+    "examples": [
+      { "korean": "아메리카노 주세요", "english": "An americano please." }
+    ]
+  },
+  {
+    "category": "Food and ordering ",
+    "korean": "오렌지/사과/토마토/포도 주스",
+    "romanization": "juseu",
+    "meaning": "Orange/Apple/Tomato/Grape juice",
+    "explanation": "",
+    "examples": [
+      { "korean": "오렌지 주스 주세요", "english": "An orange juice please." },
+      { "korean": "사과 주스 주세요", "english": "An apple juice please." }
+    ]
+  },
+  {
+    "category": "Food and ordering ",
+    "korean": "빵",
+    "romanization": "bbang",
+    "meaning": "Bread",
+    "explanation": "",
+    "examples": [
+      { "korean": "빵 주세요", "english": "Some bread please." }
+    ]
+  },
+  {
+    "category": "Food and ordering ",
+    "korean": "쿠키",
+    "romanization": "kuki",
+    "meaning": "Cookie",
+    "explanation": "",
+    "examples": [
+      { "korean": "쿠키 주세요", "english": "A cookie please." }
+    ]
+  },
+  {
+    "category": "Food and ordering ",
+    "korean": "샌드위치",
+    "romanization": "saedeuwuichi",
+    "meaning": "Sandwich",
+    "explanation": "",
+    "examples": [
+      { "korean": "샌드위치 주세요", "english": "A sandwich please." }
     ]
   }
 ]

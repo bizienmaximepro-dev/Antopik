@@ -94,5 +94,18 @@
       { "korean": "아니요, 없어요", "english": "No, I don't."},
       { "korean": "저는 한국어 사전이 있어요", "english": "I have a korean dictionary "}
     ]
+  },
+  {
+    "category": "Ask politely",
+    "korean": "V-(으)세요",
+    "romanization": "V-(eu)seyo",
+    "meaning": "Please V (me) N please.",
+    "explanation": "V-(으)세요 is used in conjunction with verb to ask someone to do something politely.",
+    "examples": [
+      { "korean": "빵 주세요", "english": "Please bring me some bread. (주다 = to give)" },
+      { "korean": "네, 잠깐만 기다리세요", "english": "Sure, please wait a moment. (잠깐만 = just a moment, 기다리다 = to wait)"},
+      { "korean": "여기 앉으세요", "english": "Please sit here. (앉다 = to sit)"}
+    ],
+    "tip" : "Some verbs to use :\n주다 (To give); 기다리다 (To wait); 쓰다 (To write); 보다 (To look/see); 읽다 (To read); 쉬다 (To rest); 앉다 (To sit)."
   }
 ]
